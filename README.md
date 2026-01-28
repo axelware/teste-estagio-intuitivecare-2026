@@ -1,0 +1,1 @@
+# teste-estagio-intuitivecare-2026

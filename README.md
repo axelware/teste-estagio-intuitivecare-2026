@@ -182,6 +182,4 @@ O projeto foi desenvolvido priorizando:
 
 Mesmo sem cobrir todos os cenários possíveis, a base entregue é funcional, extensível e alinhada ao objetivo do teste.
 
-
-<<<<<<< HEAD
 **Obrigado pela oportunidade!** 🚀

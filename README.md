@@ -1,11 +1,5 @@
 # Teste de Entrada para Estagiários v2.0
 
-**Candidato:** Daniel
-**Repositório:** teste-estagio-intuitivecare-2026
-**Empresa:** Intuitive Care – Healthtech SaaS Vertical
-
----
-
 ## 📌 Sobre o Teste
 
 Este projeto foi desenvolvido como parte do **Teste de Entrada para Estagiários v2.0** da **Intuitive Care**.

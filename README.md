@@ -185,6 +185,3 @@ Mesmo sem cobrir todos os cenários possíveis, a base entregue é funcional, ex
 
 <<<<<<< HEAD
 **Obrigado pela oportunidade!** 🚀
-=======
-**Obrigado pela oportunidade!** 🚀
->>>>>>> cb631e3fa54998b963e5086a2cc69566beb9a433
